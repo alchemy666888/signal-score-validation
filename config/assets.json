@@ -1,0 +1,26 @@
+{
+  "assets": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "HYPEUSDT",
+    "ZECUSDT",
+    "XAUUSD",
+    "CLUSD",
+    "EURUSD",
+    "NVDAUSDT",
+    "MUUSDT",
+    "SPCXUSDT",
+    "SNDKUSDT",
+    "INTCUSDT",
+    "MRVLUSDT"
+  ],
+  "binance_interval": "4h",
+  "lookback_months": 12,
+  "request_timeout_seconds": 20,
+  "request_retries": 3,
+  "request_delay_seconds": 0.1,
+  "binance_base_urls": [
+    "https://api.binance.com",
+    "https://data-api.binance.vision"
+  ]
+}

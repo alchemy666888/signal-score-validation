@@ -1,0 +1,31 @@
+{
+  "signal_score_weights": {
+    "trend": 0.30,
+    "momentum": 0.25,
+    "volatility": 0.20,
+    "volume": 0.15,
+    "regime_fit": 0.10
+  },
+  "zone_thresholds": {
+    "enter_min": 65,
+    "prepare_min": 50,
+    "prepare_max": 64
+  },
+  "scoring": {
+    "signal_strategy": "MOMENTUM",
+    "volume_intermediate_fraction": 0.6666666667
+  },
+  "backtest_params": {
+    "starting_capital": 2000.0,
+    "risk_per_trade": 50.0,
+    "max_positions": 4,
+    "risk_free_rate_annual": 0.04,
+    "periods_per_year": 2190
+  },
+  "validation": {
+    "minimum_candles": 250,
+    "minimum_group_signals": 20,
+    "consistent_assets_required": 8,
+    "consistent_months_required": 8
+  }
+}
